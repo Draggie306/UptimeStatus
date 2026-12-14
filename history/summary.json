@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 203,
-    "timeDay": 446,
-    "timeWeek": 487,
-    "timeMonth": 493,
-    "timeYear": 212,
+    "time": 205,
+    "timeDay": 763,
+    "timeWeek": 510,
+    "timeMonth": 511,
+    "timeYear": 214,
     "dailyMinutesDown": {}
   },
   {
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 188,
-    "timeDay": 112,
-    "timeWeek": 126,
-    "timeMonth": 163,
+    "timeDay": 158,
+    "timeWeek": 129,
+    "timeMonth": 164,
     "timeYear": 163,
     "dailyMinutesDown": {
       "2026-04-10": 54
@@ -49,9 +49,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 208,
-    "timeDay": 173,
-    "timeWeek": 172,
-    "timeMonth": 229,
+    "timeDay": 253,
+    "timeWeek": 180,
+    "timeMonth": 223,
     "timeYear": 202,
     "dailyMinutesDown": {
       "2026-04-10": 50
@@ -74,7 +74,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-13": 686,
+      "2026-12-14": 730,
+      "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -437,8 +438,7 @@
       "2025-12-18": 1440,
       "2025-12-17": 1440,
       "2025-12-16": 1440,
-      "2025-12-15": 1440,
-      "2025-12-14": 1440
+      "2025-12-15": 1440
     }
   },
   {
@@ -447,16 +447,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/brigaders-stats.ibaguette.com.ico",
     "slug": "baguette-brigade-helper-bot",
     "status": "up",
-    "uptime": "61.24%",
+    "uptime": "61.31%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.45%",
     "uptimeYear": "92.73%",
-    "time": 355,
-    "timeDay": 213,
-    "timeWeek": 212,
-    "timeMonth": 235,
-    "timeYear": 353,
+    "time": 354,
+    "timeDay": 163,
+    "timeWeek": 203,
+    "timeMonth": 234,
+    "timeYear": 352,
     "dailyMinutesDown": {
       "2026-02-11": 45,
       "2026-02-27": 389,
@@ -520,9 +520,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 201,
-    "timeDay": 135,
-    "timeWeek": 160,
-    "timeMonth": 199,
+    "timeDay": 219,
+    "timeWeek": 162,
+    "timeMonth": 203,
     "timeYear": 196,
     "dailyMinutesDown": {}
   },
@@ -532,16 +532,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/client.draggie.games.ico",
     "slug": "draggie-games-authentication-services",
     "status": "up",
-    "uptime": "91.38%",
+    "uptime": "91.39%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.45%",
     "uptimeYear": "92.31%",
-    "time": 570,
-    "timeDay": 534,
-    "timeWeek": 608,
-    "timeMonth": 604,
-    "timeYear": 522,
+    "time": 571,
+    "timeDay": 640,
+    "timeWeek": 617,
+    "timeMonth": 603,
+    "timeYear": 521,
     "dailyMinutesDown": {
       "2026-02-27": 389,
       "2026-03-07": 24,
@@ -606,10 +606,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 259,
-    "timeDay": 161,
-    "timeWeek": 143,
-    "timeMonth": 227,
-    "timeYear": 240,
+    "timeDay": 362,
+    "timeWeek": 177,
+    "timeMonth": 231,
+    "timeYear": 241,
     "dailyMinutesDown": {}
   },
   {
@@ -623,11 +623,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.65%",
     "uptimeYear": "99.97%",
-    "time": 431,
-    "timeDay": 382,
-    "timeWeek": 447,
-    "timeMonth": 429,
-    "timeYear": 427,
+    "time": 432,
+    "timeDay": 733,
+    "timeWeek": 498,
+    "timeMonth": 433,
+    "timeYear": 428,
     "dailyMinutesDown": {
       "2026-11-22": 153
     }
@@ -638,15 +638,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/geog.uk.ico",
     "slug": "geog-uk-homepage",
     "status": "up",
-    "uptime": "47.53%",
+    "uptime": "47.63%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "60.61%",
+    "uptimeYear": "60.89%",
     "time": 141,
-    "timeDay": 113,
-    "timeWeek": 143,
-    "timeMonth": 172,
+    "timeDay": 158,
+    "timeWeek": 129,
+    "timeMonth": 174,
     "timeYear": 151,
     "dailyMinutesDown": {
       "2026-05-06": 375,
@@ -791,8 +791,7 @@
       "2025-12-18": 1440,
       "2025-12-17": 1440,
       "2025-12-16": 1440,
-      "2025-12-15": 1440,
-      "2025-12-14": 1440
+      "2025-12-15": 1440
     }
   },
   {
@@ -801,15 +800,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/geog.uk.ico",
     "slug": "geog-uk-homepage",
     "status": "up",
-    "uptime": "47.53%",
+    "uptime": "47.63%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "60.61%",
+    "uptimeYear": "60.89%",
     "time": 141,
-    "timeDay": 113,
-    "timeWeek": 143,
-    "timeMonth": 172,
+    "timeDay": 158,
+    "timeWeek": 129,
+    "timeMonth": 174,
     "timeYear": 151,
     "dailyMinutesDown": {
       "2026-05-06": 375,
@@ -954,8 +953,7 @@
       "2025-12-18": 1440,
       "2025-12-17": 1440,
       "2025-12-16": 1440,
-      "2025-12-15": 1440,
-      "2025-12-14": 1440
+      "2025-12-15": 1440
     }
   },
   {
@@ -964,15 +962,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/oling.dev.ico",
     "slug": "oling-dev-homepage",
     "status": "up",
-    "uptime": "38.88%",
+    "uptime": "38.99%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "60.61%",
+    "uptimeYear": "60.89%",
     "time": 211,
-    "timeDay": 246,
-    "timeWeek": 223,
-    "timeMonth": 289,
+    "timeDay": 312,
+    "timeWeek": 234,
+    "timeMonth": 294,
     "timeYear": 229,
     "dailyMinutesDown": {
       "2026-05-06": 375,
@@ -1117,8 +1115,7 @@
       "2025-12-18": 1440,
       "2025-12-17": 1440,
       "2025-12-16": 1440,
-      "2025-12-15": 1440,
-      "2025-12-14": 1440
+      "2025-12-15": 1440
     }
   }
 ]
